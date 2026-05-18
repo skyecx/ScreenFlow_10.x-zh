@@ -94,11 +94,7 @@ defaults delete net.telestream.screenflow10 AppleLanguages
 - 个别运行时动态文本仍可能显示英文，这通常不是汉化包安装失败，而是程序内部有部分字符串并不来自 `.lproj` 资源。
 - 本汉化包不会清除已激活状态；授权信息与本地化资源是分开的。
 
-## 分发说明
+## 声明
+本汉化包仅供研究使用，请购买ScreenFlow正版软件。如有侵权，请联系删除。
 
-如果你要分发给其他用户，建议直接发送整个目录：
 
-- `ScreenFlow_10.5.2_汉化软件包`
-- `使用说明.md`
-
-这样对方只需要按本文步骤复制 `zh_CN.lproj` 和 `zh_Hans.lproj` 即可。
