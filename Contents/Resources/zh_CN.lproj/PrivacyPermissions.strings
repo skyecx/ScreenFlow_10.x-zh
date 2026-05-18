@@ -1,0 +1,24 @@
+/* Class = "NSTextFieldCell"; title = "Recording:"; ObjectID = "boM-09-TRk"; */
+"boM-09-TRk.title" = "录制：";
+
+/* Class = "NSButtonCell"; title = "Enable Screen Capture"; ObjectID = "ewp-cd-j4P"; */
+"ewp-cd-j4P.title" = "启用屏幕捕获";
+
+/* Class = "NSButtonCell"; title = "Enable Camera"; ObjectID = "g1b-AI-KVT"; */
+"g1b-AI-KVT.title" = "启用相机";
+
+/* Class = "NSButtonCell"; title = "Enable Microphone"; ObjectID = "Jjh-Ta-7rU"; */
+"Jjh-Ta-7rU.title" = "启用麦克风";
+
+/* Class = "NSTextFieldCell"; title = "Grant ScreenFlow Permissions"; ObjectID = "kc3-0c-HI5"; */
+"kc3-0c-HI5.title" = "授予 ScreenFlow 权限";
+
+/* Class = "NSTextFieldCell"; title = "ScreenFlow requires permission from you to access these features:"; ObjectID = "rps-5C-im1"; */
+"rps-5C-im1.title" = "ScreenFlow 需要您的许可才能访问这些功能：";
+
+/* Class = "NSButtonCell"; title = "Enable Keyboard Capture"; ObjectID = "V3f-gB-Fxs"; */
+"V3f-gB-Fxs.title" = "启用键盘捕获";
+
+/* Class = "NSTextFieldCell"; title = "Optional:"; ObjectID = "wCx-xw-3Hn"; */
+"wCx-xw-3Hn.title" = "可选：";
+

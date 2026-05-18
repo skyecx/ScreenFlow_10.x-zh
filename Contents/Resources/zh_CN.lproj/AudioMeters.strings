@@ -1,0 +1,27 @@
+/* Class = "NSButton"; ibExternalAccessibilityDescription = "Mute to Speakers"; ObjectID = "GEX-Qc-t35"; */
+"GEX-Qc-t35.ibExternalAccessibilityDescription" = "静音扬声器";
+
+/* Class = "NSButton"; ibShadowedToolTip = "Toggles muting of the audio preview for this document"; ObjectID = "GEX-Qc-t35"; */
+"GEX-Qc-t35.ibShadowedToolTip" = "切换此文档的音频预览的静音";
+
+/* Class = "NSView"; ibExternalAccessibilityDescription = "Master Audio Meter"; ObjectID = "jv9-2o-Lle"; */
+"jv9-2o-Lle.ibExternalAccessibilityDescription" = "主音频表";
+
+/* Class = "NSView"; ibExternalAccessibilityHelp = "audio meter"; ObjectID = "jv9-2o-Lle"; */
+"jv9-2o-Lle.ibExternalAccessibilityHelp" = "音频表";
+
+/* Class = "NSView"; ibShadowedToolTip = "Master audio level."; ObjectID = "jv9-2o-Lle"; */
+"jv9-2o-Lle.ibShadowedToolTip" = "主音频电平。";
+
+/* Class = "NSView"; ibExternalAccessibilityDescription = "Master Audio Meter"; ObjectID = "tNu-Rw-Xnh"; */
+"tNu-Rw-Xnh.ibExternalAccessibilityDescription" = "主音频表";
+
+/* Class = "NSView"; ibExternalAccessibilityHelp = "audio meter"; ObjectID = "tNu-Rw-Xnh"; */
+"tNu-Rw-Xnh.ibExternalAccessibilityHelp" = "音频表";
+
+/* Class = "NSView"; ibShadowedToolTip = "Master audio level."; ObjectID = "tNu-Rw-Xnh"; */
+"tNu-Rw-Xnh.ibShadowedToolTip" = "主音频电平。";
+
+"tPE-6v-zIL.ibShadowedToolTip" = "调整最终音量混音：在预览和导出时生效";
+"ztk-lR-ybU.ibExternalAccessibilityDescription" = "显示主音量控制";
+"ztk-lR-ybU.ibShadowedToolTip" = "显示/隐藏音量滑块";

@@ -1,0 +1,9 @@
+/* Class = "NSMenuItem"; title = "Item 1"; ObjectID = "0nf-tJ-GJ8"; */
+"0nf-tJ-GJ8.title" = "Item 1";
+
+/* Class = "NSTextFieldCell"; title = "Background:"; ObjectID = "7mM-DN-olv"; */
+"7mM-DN-olv.title" = "背景：";
+
+/* Class = "NSTextFieldCell"; title = "Amount:"; ObjectID = "ddz-ea-bxf"; */
+"ddz-ea-bxf.title" = "数量：";
+

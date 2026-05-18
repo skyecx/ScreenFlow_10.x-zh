@@ -1,0 +1,65 @@
+/* Class = "NSButton"; ibShadowedToolTip = "Sets or removes the timer for the next recording."; ObjectID = "1Rl-d7-Ubo"; */
+"1Rl-d7-Ubo.ibShadowedToolTip" = "设置或删除下一次录制的计时器.";
+
+/* Class = "NSButtonCell"; title = "Record Video from:"; ObjectID = "3i5-m0-Uvq"; */
+"6CJ-Bw-qSa.title" = "录制视频来自:";
+
+/* Class = "NSTextFieldCell"; title = "minutes"; ObjectID = "6xm-ll-kFV"; */
+"6xm-ll-kFV.title" = "分钟";
+
+/* Class = "NSTextFieldCell"; title = "Timeline Framerate:"; ObjectID = "aPK-AO-o27"; */
+"aPK-AO-o27.title" = "时间轴帧率:";
+
+/* Class = "NSTextFieldCell"; title = "Stop recording after:"; ObjectID = "boX-7c-hRm"; */
+"boX-7c-hRm.title" = "之后停止录制:";
+
+/* Class = "NSTextFieldCell"; title = "Format:"; ObjectID = "eoV-gO-Sa2"; */
+"eoV-gO-Sa2.title" = "格式:";
+
+/* Class = "NSTextFieldCell"; title = "hours"; ObjectID = "F1Q-ND-sKP"; */
+"F1Q-ND-sKP.title" = "小时";
+
+/* Class = "NSButtonCell"; title = "Button"; ObjectID = "hls-4S-QLk"; */
+"hls-4S-QLk.title" = "按钮";
+
+/* Class = "NSTextFieldCell"; title = "seconds"; ObjectID = "hUl-5P-1zs"; */
+"hUl-5P-1zs.title" = "秒";
+
+/* Class = "NSPopUpButton"; ibShadowedToolTip = "iOS recording captures both audio & video."; ObjectID = "kx2-aA-WuC"; */
+"kx2-aA-WuC.ibShadowedToolTip" = "iOS录制功能可捕获音频和视频。";
+
+/* Class = "NSButtonCell"; title = "Record iOS Device:"; ObjectID = "lAX-Gd-ezx"; */
+"lAX-Gd-ezx.title" = "录制iOS设备:";
+
+/* Class = "NSButtonCell"; title = "Button"; ObjectID = "qa0-Id-3tb"; */
+"qa0-Id-3tb.title" = "按钮";
+
+/* Class = "NSTextFieldCell"; title = "minutes"; ObjectID = "R9H-oA-ZhC"; */
+"R9H-oA-ZhC.title" = "分钟";
+
+/* Class = "NSButtonCell"; title = "Record Audio from:"; ObjectID = "Wby-aK-fZk"; */
+"Wby-aK-fZk.title" = "录制音频来自:";
+
+/* Class = "NSButton"; ibShadowedToolTip = "iOS recording captures both audio & video."; ObjectID = "WSq-DG-gFD"; */
+"WSq-DG-gFD.ibShadowedToolTip" = "在iOS录制中捕获音频和视频。";
+
+/* Class = "NSTextFieldCell"; title = "Record Desktop Framerate:"; ObjectID = "YBA-zT-kDm"; */
+"YBA-zT-kDm.title" = "记录桌面帧率:";
+
+/* Class = "NSButtonCell"; title = "Record in loop for:"; ObjectID = "YRP-XM-30w"; */
+"YRP-XM-30w.title" = "循环录制时间:";
+
+/* Class = "NSButtonCell"; title = "Record Desktop from:"; ObjectID = "3LH-sh-Y4r"; */
+"dgj-vX-SLe.title" = "录制桌面:";
+
+/* Class = "NSButtonCell"; title = "Record Audio from:"; ObjectID = "4jX-qm-fKi"; */
+"4jX-qm-fKi.title" = "录制音频来自:";
+
+/* Class = "NSButtonCell"; title = "Button"; ObjectID = "lP8-gK-1vj"; */
+"lP8-gK-1vj.title" = "按钮";
+
+/* Class = "NSButtonCell"; title = "Record Computer Audio"; ObjectID = "pWg-WH-oT6"; */
+"s4f-jH-KwK.title" = "录制计算机音频";
+
+/* Class = "NSButtonCell"; title = "Record Screen from:"; ObjectID = "wQI-s1-xm0"; */
+"wQI-s1-xm0.title" = "录制iOS设备:";

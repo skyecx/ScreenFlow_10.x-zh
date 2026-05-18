@@ -1,0 +1,16 @@
+/* Class = "NSTextFieldCell"; title = "Stop recording after:"; ObjectID = "ajE-CF-9ML"; */
+"ajE-CF-9ML.title" = "录制将在以下时间后停止：";
+
+
+/* Class = "NSTextFieldCell"; title = "minutes"; ObjectID = "DKe-U8-bMA"; */
+"DKe-U8-bMA.title" = "分钟";
+
+
+/* Class = "NSTextFieldCell"; title = "seconds"; ObjectID = "eei-B9-2HD"; */
+"eei-B9-2HD.title" = "秒";
+
+
+/* Class = "NSButton"; ibShadowedToolTip = "Sets or removes the timer for the next recording."; ObjectID = "okQ-4K-uxd"; */
+"okQ-4K-uxd.ibShadowedToolTip" = "设置或移除下一次录制的计时器。";
+
+

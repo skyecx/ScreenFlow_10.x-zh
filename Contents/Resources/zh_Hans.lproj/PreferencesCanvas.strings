@@ -1,0 +1,30 @@
+/* Class = "NSTextFieldCell"; title = "Snapping:"; ObjectID = "0Km-kp-6xi"; */
+"0Km-kp-6xi.title" = "捕捉：";
+
+/* Class = "NSButtonCell"; title = "Snap to the edges of Canvas"; ObjectID = "e4f-DW-Ily"; */
+"e4f-DW-Ily.title" = "捕捉到画布的边缘";
+
+/* Class = "NSTextFieldCell"; title = "Default Background Color:"; ObjectID = "hUe-DL-I3Y"; */
+"hUe-DL-I3Y.title" = "默认背景色：";
+
+/* Class = "NSColorWell"; ibShadowedToolTip = "Changes the color of snap indicator lines in the canvas"; ObjectID = "kb6-mh-0ES"; */
+"kb6-mh-0ES.ibShadowedToolTip" = "更改画布中捕捉指示线的颜色";
+
+/* Class = "NSColorWell"; ibShadowedToolTip = "Changes the default background color for new documents"; ObjectID = "mZJ-Tw-0aO"; */
+"mZJ-Tw-0aO.ibShadowedToolTip" = "更改新文档的默认背景颜色";
+
+/* Class = "NSButtonCell"; title = "Snap to other clips in Canvas"; ObjectID = "Ozt-zb-Jzo"; */
+"Ozt-zb-Jzo.title" = "捕捉到画布中的其他剪辑";
+
+/* Class = "NSButtonCell"; title = "Lock Aspect Ratio when scaling with mouse"; ObjectID = "TDb-D7-rsF"; */
+"TDb-D7-rsF.title" = "用鼠标放大/缩小时固定纵横比";
+
+/* Class = "NSTextFieldCell"; title = "This setting can be inverted in the canvas using the Shift Key"; ObjectID = "THl-J3-Y3E"; */
+"THl-J3-Y3E.title" = "您可以使用 Shift 键在画布中反转此设置。";
+
+/* Class = "NSTextFieldCell"; title = "Snap Line Color:"; ObjectID = "wiI-t2-8mZ"; */
+"wiI-t2-8mZ.title" = "捕捉线颜色：";
+
+/* Class = "NSButtonCell"; title = "Show Z Rotation Controls"; ObjectID = "X1A-QC-6wM"; */
+"X1A-QC-6wM.title" = "显示 Z 旋转控制";
+

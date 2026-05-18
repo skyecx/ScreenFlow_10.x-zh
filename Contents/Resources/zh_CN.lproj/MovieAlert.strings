@@ -1,0 +1,12 @@
+
+/* Class = "NSTextFieldCell"; title = "Adding an Action to a clip enables you to modify the properties of your video or screen recording over a period of time"; ObjectID = "8"; */
+"8.title" = "通过向剪辑添加操作，您可以在一段时间内修改视频或屏幕录制的属性";
+
+/* Class = "NSButtonCell"; title = "Do not show this message again"; ObjectID = "11"; */
+"11.title" = "不要再显示此消息";
+
+/* Class = "NSButtonCell"; title = "OK"; ObjectID = "13"; */
+"13.title" = "确定";
+
+/* Class = "NSTextFieldCell"; title = "This example screencast shows you how to add a zoom and pan effect to your presentation by :\n\n1. Adding a Video Action\n2. Resizing and moving the Screen Recording"; ObjectID = "44"; */
+"44.title" = "此示例截屏视频显示如何通过以下方式为演示文稿添加缩放和平移效果:\n\n1. 添加视频动作\n2. 调整和移动屏幕录制";

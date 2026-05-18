@@ -1,0 +1,32 @@
+
+/* Class = "NSButtonCell"; ibShadowedToolTip = "The new recording will be added to the document selected in the popup.  The new recording is added to the Document Media panel, and you need to then drag it to the timeline."; ObjectID = "20"; */
+"20.ibShadowedToolTip" = "新录制将添加到弹出窗口中选择的文档中。 新录制将添加到“文档媒体”面板，然后您需要将其拖到时间轴.";
+
+/* Class = "NSButtonCell"; title = "Add to Document :"; ObjectID = "20"; */
+"20.title" = "添加到文档 :";
+
+/* Class = "NSButtonCell"; ibShadowedToolTip = "A new document will be created with the recording you have just made."; ObjectID = "21"; */
+"21.ibShadowedToolTip" = "将使用您刚制作的录制创建一个新文档.";
+
+/* Class = "NSButtonCell"; title = "Create New Document"; ObjectID = "21"; */
+"21.title" = "创建新文档";
+
+/* Class = "NSButtonCell"; title = "Radio"; ObjectID = "22"; */
+"22.title" = "Radio";
+
+/* Class = "NSMenu"; title = "OtherViews"; ObjectID = "24"; */
+"24.title" = "OtherViews";
+
+/* Class = "NSMenuItem"; title = "Item 3"; ObjectID = "25"; */
+"25.title" = "Item 3";
+
+/* Class = "NSMenuItem"; title = "Item 2"; ObjectID = "26"; */
+"26.title" = "Item 2";
+
+/* Class = "NSMenuItem"; title = "Untitled"; ObjectID = "27"; */
+"27.title" = "无标题";
+"Gjz-gf-KvA.ibShadowedIsNilPlaceholder" = "可选";
+"Kp7-7z-av2.title" = "添加到文稿：";
+"gDD-YF-Cb7.title" = "名称：";
+"k7w-wY-y6r.title" = "将片段添加到时间线";
+"k8o-22-Sz5.title" = "创建新文稿";

@@ -1,0 +1,9 @@
+/* Class = "NSButton"; ibExternalAccessibilityDescription = "fast forward"; ObjectID = "7V3-dl-jZ5"; */
+"7V3-dl-jZ5.ibExternalAccessibilityDescription" = "快进";
+
+/* Class = "NSButton"; ibExternalAccessibilityDescription = "play/pause"; ObjectID = "ojE-N4-kpG"; */
+"ojE-N4-kpG.ibExternalAccessibilityDescription" = "播放／暂停";
+
+/* Class = "NSButton"; ibExternalAccessibilityDescription = "rewind"; ObjectID = "p52-Li-knQ"; */
+"p52-Li-knQ.ibExternalAccessibilityDescription" = "倒带";
+

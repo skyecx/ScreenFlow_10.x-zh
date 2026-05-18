@@ -1,0 +1,9 @@
+/* Class = "NSButton"; ibShadowedToolTip = "Mark out point"; ObjectID = "fSr-yY-VuU"; */
+"fSr-yY-VuU.ibShadowedToolTip" = "标记出点";
+
+/* Class = "NSButton"; ibShadowedToolTip = "Add clip to timeline"; ObjectID = "hnY-tT-vg3"; */
+"hnY-tT-vg3.ibShadowedToolTip" = "将片段添加到时间线";
+
+/* Class = "NSButton"; ibShadowedToolTip = "Mark in point"; ObjectID = "JNM-6f-d4q"; */
+"JNM-6f-d4q.ibShadowedToolTip" = "标记入点";
+

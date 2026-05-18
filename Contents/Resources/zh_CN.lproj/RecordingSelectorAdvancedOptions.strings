@@ -1,0 +1,27 @@
+/* Class = "NSTextFieldCell"; title = "Timeline Framerate:"; ObjectID = "1KZ-md-X93"; */
+"1KZ-md-X93.title" = "时间线帧率：";
+
+/* Class = "NSTextFieldCell"; title = "minutes"; ObjectID = "6wN-76-1EB"; */
+"6wN-76-1EB.title" = "分";
+
+/* Class = "NSTextFieldCell"; title = "Stop recording after:"; ObjectID = "ajE-CF-9ML"; */
+"ajE-CF-9ML.title" = "结束后停止录制：";
+
+/* Class = "NSTextFieldCell"; title = "Record Desktop Framerate:"; ObjectID = "bYA-l5-wV1"; */
+"bYA-l5-wV1.title" = "录制桌面帧率：";
+
+/* Class = "NSTextFieldCell"; title = "minutes"; ObjectID = "DKe-U8-bMA"; */
+"DKe-U8-bMA.title" = "分";
+
+/* Class = "NSTextFieldCell"; title = "seconds"; ObjectID = "eei-B9-2HD"; */
+"eei-B9-2HD.title" = "秒";
+
+/* Class = "NSButtonCell"; title = "Record in loop for:"; ObjectID = "jzj-0u-sgJ"; */
+"jzj-0u-sgJ.title" = "循环录制时间：";
+
+/* Class = "NSButton"; ibShadowedToolTip = "Sets or removes the timer for the next recording."; ObjectID = "okQ-4K-uxd"; */
+"okQ-4K-uxd.ibShadowedToolTip" = "设置或删除下一次录制的计时器。";
+
+/* Class = "NSTextFieldCell"; title = "hours"; ObjectID = "ZhD-Qw-rML"; */
+"ZhD-Qw-rML.title" = "小时";
+

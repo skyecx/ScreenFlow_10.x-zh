@@ -1,0 +1,24 @@
+/* Class = "NSButtonCell"; title = "Choose..."; ObjectID = "9Hr-sP-A9G"; */
+"9Hr-sP-A9G.title" = "选择...";
+
+/* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "cIG-Fe-T0J"; */
+"cIG-Fe-T0J.title" = "Text Cell";
+
+/* Class = "NSButtonCell"; title = "Continue"; ObjectID = "jnA-Eh-aAK"; */
+"jnA-Eh-aAK.title" = "继续";
+
+/* Class = "NSTextFieldCell"; title = "Label"; ObjectID = "JVd-6U-4wq"; */
+"JVd-6U-4wq.title" = "Label";
+
+/* Class = "NSTextFieldCell"; title = "ScreenFlow was unable to locate the following files in your document.  If the files have moved, you can select the new location.  If the files have been deleted, you can 'Remove' the content from the document.  These errors must be resolved before continuing."; ObjectID = "KtA-Eo-1Zz"; */
+"KtA-Eo-1Zz.title" = "ScreenFlow无法在您的文档中找到以下文件。如果文件已移动，则可以选择新位置。如果文件已删除，则可以从文档中'删除'内容。必须先解决这些错误，然后再继续。";
+
+/* Class = "NSTableColumn"; headerCell.title = "File Paths"; ObjectID = "LTA-br-n3y"; */
+"LTA-br-n3y.headerCell.title" = "文件路径";
+
+/* Class = "NSButtonCell"; title = "Remove "; ObjectID = "RAj-dS-hD5"; */
+"RAj-dS-hD5.title" = "移除 ";
+
+/* Class = "NSTextFieldCell"; title = "Label"; ObjectID = "sSR-AQ-toU"; */
+"sSR-AQ-toU.title" = "标签";
+

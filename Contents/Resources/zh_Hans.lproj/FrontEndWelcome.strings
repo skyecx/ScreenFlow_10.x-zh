@@ -1,0 +1,24 @@
+/* Class = "NSButtonCell"; title = "Send diagnostics and usage information"; ObjectID = "cOk-9g-Ig1"; */
+"cOk-9g-Ig1.title" = "发送诊断和使用信息";
+
+
+/* Class = "NSTextFieldCell"; title = "Get Started:"; ObjectID = "G1W-Rr-OgY"; */
+"G1W-Rr-OgY.title" = "开始：";
+
+
+/* Class = "NSTextFieldCell"; title = "Hello and Welcome to:"; ObjectID = "gDP-nD-edY"; */
+"gDP-nD-edY.title" = "欢迎使用";
+
+
+/* Class = "NSTextFieldCell"; title = "Help us improve ScreenFlow by sending anonymous usage data\nThis can be changed at any time in 'Preferences'"; ObjectID = "sjf-Vi-eaH"; */
+"sjf-Vi-eaH.title" = "通过发送匿名使用数据帮助我们改进 ScreenFlow\n此设置可随时在“偏好设置”中更改";
+
+
+/* Class = "NSButtonCell"; title = "Grant Permissions..."; ObjectID = "zIr-8B-Duu"; */
+"zIr-8B-Duu.title" = "授予权限...";
+
+
+/* Class = "NSTextFieldCell"; title = "ScreenFlow 10"; ObjectID = "ZYu-TV-qLC"; */
+"ZYu-TV-qLC.title" = "ScreenFlow 10";
+
+

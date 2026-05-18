@@ -1,0 +1,14 @@
+/* Class = "NSButtonCell"; title = "+"; ObjectID = "2H0-rk-8Mf"; */
+"2H0-rk-8Mf.title" = "+";
+
+/* Class = "NSTextFieldCell"; title = "<do not localize>"; ObjectID = "9"; */
+"9.title" = "<do not localize>";
+
+/* Class = "NSMenu"; title = "OtherViews"; ObjectID = "24"; */
+"24.title" = "OtherViews";
+
+/* Class = "NSButton"; ibShadowedToolTip = "Styles"; ObjectID = "sVX-Bh-g36"; */
+"sVX-Bh-g36.ibShadowedToolTip" = "样式";
+
+"SGd-vu-Ouk.title" = "+";
+"sVX-Bh-g36.ibExternalAccessibilityDescription" = "显示样式";

@@ -1,0 +1,96 @@
+/* Class = "NSTextFieldCell"; title = "Default Track Height:"; ObjectID = "0K3-TI-2lD"; */
+"0K3-TI-2lD.title" = "默认轨道高度：";
+
+/* Class = "NSButtonCell"; title = "Reposition scrubber after pasting"; ObjectID = "3ml-Ci-Kgc"; */
+"3ml-Ci-Kgc.title" = "粘贴后重新放置洗涤器";
+
+/* Class = "NSButton"; ibShadowedToolTip = "When checked, the scrubber will move to the end of new clips that are pasted into the timeline."; ObjectID = "8TM-ca-eZv"; */
+"8TM-ca-eZv.ibShadowedToolTip" = "当你打开这个复选框时，剪贴条会移动到粘贴在时间线上的新剪贴的末尾。";
+
+/* Class = "NSButton"; ibShadowedToolTip = "When checked, the action menu icons will no longer appear when moving the mouse over clips in the timeline."; ObjectID = "14f-eX-OFP"; */
+"14f-eX-OFP.ibShadowedToolTip" = "当你打开这个复选框时，即使你把鼠标指针放在时间线上的剪辑上，动作菜单的图标也不会显示出来。";
+
+/* Class = "NSMenu"; title = "OtherViews"; ObjectID = "aa1-qC-db3"; */
+"aa1-qC-db3.title" = "OtherViews";
+
+/* Class = "NSButtonCell"; title = "Sends to Timeline"; ObjectID = "CfU-D5-SxA"; */
+"CfU-D5-SxA.title" = "发送到时间线";
+
+/* Class = "NSMenuItem"; title = "Regular"; ObjectID = "DSE-Na-Wmc"; */
+"DSE-Na-Wmc.title" = "标准";
+
+/* Class = "NSTextFieldCell"; title = "Default Action Curve:"; ObjectID = "DT5-aH-Cea"; */
+"DT5-aH-Cea.title" = "默认的动作曲线：";
+
+/* Class = "NSTextFieldCell"; title = "Text"; ObjectID = "ecZ-t5-Bbh"; */
+"ecZ-t5-Bbh.title" = "文本";
+
+/* Class = "NSTextFieldCell"; title = "Editing:"; ObjectID = "EdF-yR-Qdg"; */
+"EdF-yR-Qdg.title" = "编辑：";
+
+/* Class = "NSMenuItem"; title = "Large"; ObjectID = "eKm-5I-q6g"; */
+"eKm-5I-q6g.title" = "大";
+
+/* Class = "NSButtonCell"; title = "Opens in Clip Editor"; ObjectID = "EME-eI-7PF"; */
+"EME-eI-7PF.title" = "用剪辑编辑器打开";
+
+/* Class = "NSButtonCell"; title = "Hide action menu overlay in clips"; ObjectID = "Fnn-VO-F3l"; */
+"Fnn-VO-F3l.title" = "隐藏剪辑的动作菜单覆盖";
+
+/* Class = "NSTextFieldCell"; title = "Double click in Media Catalog:"; ObjectID = "FqP-EX-CEV"; */
+"FqP-EX-CEV.title" = "双击媒体目录：";
+
+/* Class = "NSTextFieldCell"; title = "Default Durations:"; ObjectID = "gDY-LE-ZWW"; */
+"gDY-LE-ZWW.title" = "默认长度：";
+
+/* Class = "NSPopUpButton"; ibShadowedToolTip = "The default transition to use when creating new transitions in the timeline."; ObjectID = "gTI-pA-fw2"; */
+"gTI-pA-fw2.ibShadowedToolTip" = "在时间线上创建新的过渡时使用的默认过渡。";
+
+/* Class = "NSTextFieldCell"; title = "Thumbnail Cache:"; ObjectID = "k1B-sr-BvY"; */
+"k1B-sr-BvY.title" = "缩略缓存：";
+
+/* Class = "NSMenu"; title = "OtherViews"; ObjectID = "kUe-q2-cvn"; */
+"kUe-q2-cvn.title" = "OtherViews";
+
+/* Class = "NSTableColumn"; headerCell.title = "Type"; ObjectID = "MKx-0i-no9"; */
+"MKx-0i-no9.headerCell.title" = "类型";
+
+/* Class = "NSTextFieldCell"; title = "Default Transition:"; ObjectID = "Nia-Za-5Ar"; */
+"Nia-Za-5Ar.title" = "默认转换：";
+
+/* Class = "NSTextFieldCell"; title = "MB"; ObjectID = "OAU-Y5-9vk"; */
+"OAU-Y5-9vk.title" = "MB";
+
+/* Class = "NSTableColumn"; headerCell.title = "Duration"; ObjectID = "p8j-Hq-uMP"; */
+"p8j-Hq-uMP.headerCell.title" = "長さ";
+
+/* Class = "NSTextFieldCell"; title = "Display:"; ObjectID = "pHP-xU-QiH"; */
+"pHP-xU-QiH.title" = "显示：";
+
+/* Class = "NSPopUpButton"; ibShadowedToolTip = "The default height to use for new tracks in the timeline."; ObjectID = "qH5-Np-g83"; */
+"qH5-Np-g83.ibShadowedToolTip" = "用于时间线的新轨迹的默认高度。";
+
+/* Class = "NSMenuItem"; title = "Small"; ObjectID = "r9N-j9-HZO"; */
+"r9N-j9-HZO.title" = "小";
+
+/* Class = "NSTextFieldCell"; title = "Limit size to"; ObjectID = "Smf-a9-TiK"; */
+"Smf-a9-TiK.title" = "限制以下尺寸、";
+
+/* Class = "NSButton"; ibShadowedToolTip = "Use SMPTE formatted timecode for all places where a time is displayed"; ObjectID = "SsC-jk-R5l"; */
+"SsC-jk-R5l.ibShadowedToolTip" = "在显示时间线的所有地方使用SMPTE格式的时间码";
+
+/* Class = "NSButtonCell"; title = "Use SMPTE timecode"; ObjectID = "vuq-Mv-QM8"; */
+"vuq-Mv-QM8.title" = "使用SMPTE时间码";
+
+/* Class = "NSMenu"; title = "OtherViews"; ObjectID = "WCP-EB-2Zp"; */
+"WCP-EB-2Zp.title" = "OtherViews";
+
+/* Class = "NSPopUpButton"; ibShadowedToolTip = "The default curve type for new actions."; ObjectID = "xd6-tJ-wgs"; */
+"xd6-tJ-wgs.ibShadowedToolTip" = "新动作的默认曲线类型。";
+
+/* Class = "NSTextFieldCell"; title = "1000"; ObjectID = "xdE-Nz-hPj"; */
+"xdE-Nz-hPj.title" = "1000";
+
+/* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "zIC-XX-qgP"; */
+"zIC-XX-qgP.title" = "Text Cell";
+

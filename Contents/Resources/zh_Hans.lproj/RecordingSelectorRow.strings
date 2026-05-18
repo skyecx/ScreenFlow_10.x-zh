@@ -1,0 +1,9 @@
+/* Class = "NSButton"; ibShadowedToolTip = "The device is no longer available"; ObjectID = "JYE-VA-jRF"; */
+"JYE-VA-jRF.ibShadowedToolTip" = "该设备不再可用";
+
+/* Class = "NSMenuItem"; title = "Item"; ObjectID = "MSH-Fv-Id5"; */
+"MSH-Fv-Id5.title" = "Item";
+
+/* Class = "NSButtonCell"; title = "Record:"; ObjectID = "WDb-eq-cUl"; */
+"WDb-eq-cUl.title" = "录制：";
+

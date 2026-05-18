@@ -1,0 +1,105 @@
+
+/* Class = "NSButton"; ibShadowedToolTip = "Check to add a captions track from the timeline captions to the finished movie file."; ObjectID = "326"; */
+"326.ibShadowedToolTip" = "选中此选项可将时间线标题添加到已完成的电影文件中.";
+
+/* Class = "NSButton"; ibExternalAccessibilityHelp = "manage"; ObjectID = "329"; */
+"329.ibExternalAccessibilityHelp" = "管理";
+
+/* Class = "NSButton"; ibShadowedToolTip = "Manage & further customize the list of codec presets."; ObjectID = "329"; */
+"329.ibShadowedToolTip" = "管理 & 进一步自定义编解码器预设列表.";
+
+/* Class = "NSButton"; ibShadowedToolTip = "Optionally adds a chapter (quick navigation) track to the finished movie.  Chapter tracks are only supported for QuickTime exports, and require named markers to be present in the timeline."; ObjectID = "331"; */
+"331.ibShadowedToolTip" = "（可选）将章节（快速导航）轨道添加到已完成的影片中。 章节轨道仅支持QuickTime导出，并且要求命名标记出现在时间轴中.";
+
+/* Class = "NSButton"; ibExternalAccessibilityHelp = "customize"; ObjectID = "335"; */
+"335.ibExternalAccessibilityHelp" = "自定义";
+
+/* Class = "NSButton"; ibShadowedToolTip = "Select a codec or change the codec settings."; ObjectID = "335"; */
+"335.ibShadowedToolTip" = "选择编解码器或更改编解码器设置.";
+
+/* Class = "NSButton"; ibShadowedToolTip = "If checked, Motion Blur will be used on the output.  This will make the output very high quality when you have used Video Actions to rotate or move clips."; ObjectID = "338"; */
+"338.ibShadowedToolTip" = "如果选中，将在输出上使用Motion Blur。 当您使用视频操作旋转或移动剪辑时，这将使输出具有非常高的质量.";
+
+/* Class = "NSMatrix"; ibExternalAccessibilityHelp = "dimensions"; ObjectID = "341"; */
+"341.ibExternalAccessibilityHelp" = "尺寸";
+
+/* Class = "NSMatrix"; ibShadowedToolTip = "Allows you to scale the resulting movie size.   ScreenFlow uses an extremely high quality scaling algorithm to create the highest quality scaled output."; ObjectID = "341"; */
+"341.ibShadowedToolTip" = "允许您缩放生成的影片大小。 ScreenFlow使用极高质量的缩放算法来创建最高质量的缩放输出.";
+
+/* Class = "NSPopUpButton"; ibShadowedToolTip = "The preset to use for the export.  You can modify the preset by pressing the 'Customize...' button."; ObjectID = "344"; */
+"344.ibShadowedToolTip" = "用于导出的预设。 您可以按“自定义...”按钮修改预设.";
+
+/* Class = "NSTextFieldCell"; title = "Preset:"; ObjectID = "346"; */
+"346.title" = "预置:";
+
+/* Class = "NSMenuItem"; title = "<do not localize>"; ObjectID = "349"; */
+"349.title" = "<do not localize>";
+
+/* Class = "NSButtonCell"; title = "Scale by"; ObjectID = "353"; */
+"353.title" = "按比例";
+
+/* Class = "NSButtonCell"; ibExternalAccessibilityHelp = "custom scale"; ObjectID = "354"; */
+"354.ibExternalAccessibilityHelp" = "自定义比例";
+
+/* Class = "NSButtonCell"; title = "Scale to custom size"; ObjectID = "354"; */
+"354.title" = "缩放到自定义大小";
+
+/* Class = "NSTextFieldCell"; title = "to %{value1}@"; ObjectID = "355"; */
+"355.title" = "到 %{value1}@";
+
+/* Class = "NSButton"; ibShadowedToolTip = "Will insert black around the edges of the output to ensure that the content maintains its aspect ratio.  This is important if the width/height you have entered is not the same ratio as the canvas width/height."; ObjectID = "356"; */
+"356.ibShadowedToolTip" = "将在输出边缘周围插入黑色以确保内容保持其宽高比。 如果输入的宽度/高度与画布宽度/高度的比率不同，则这很重要.";
+
+/* Class = "NSTextFieldCell"; title = "Width:"; ObjectID = "361"; */
+"361.title" = "宽度:";
+
+/* Class = "NSTextFieldCell"; title = "Height:"; ObjectID = "362"; */
+"362.title" = "高度:";
+
+/* Class = "NSButtonCell"; title = "Letterbox Content"; ObjectID = "365"; */
+"365.title" = "信箱内容";
+
+/* Class = "NSButtonCell"; title = "Use Motion Blur"; ObjectID = "366"; */
+"366.title" = "使用运动模糊";
+
+/* Class = "NSTextFieldCell"; title = "Dimensions:"; ObjectID = "367"; */
+"367.title" = "外形尺寸:";
+
+/* Class = "NSTextFieldCell"; title = "H.264 multi-pass video encoding at 200 k/bit per second.  AAC, 44100 (not localized)"; ObjectID = "368"; */
+"368.title" = "H.264多通道视频编码，速率为每秒200 k / bit。 AAC，44100";
+
+/* Class = "NSButtonCell"; title = "Customize..."; ObjectID = "369"; */
+"369.title" = "自定义...";
+
+/* Class = "NSTextFieldCell"; title = "Options:"; ObjectID = "370"; */
+"370.title" = "选项:";
+
+/* Class = "NSComboBoxCell"; title = "100%"; ObjectID = "371"; */
+"371.title" = "100%";
+
+/* Class = "NSTextFieldCell"; title = "(Unsupported on this GPU)"; ObjectID = "372"; */
+"372.title" = "(此GPU上不支持)";
+
+/* Class = "NSButtonCell"; title = "Add Chapter Track from Markers"; ObjectID = "373"; */
+"373.title" = "从标记添加章节跟踪";
+
+/* Class = "NSButtonCell"; title = "Manage..."; ObjectID = "375"; */
+"375.title" = "管理...";
+
+/* Class = "NSButtonCell"; title = "DEBUG"; ObjectID = "376"; */
+"376.title" = "调试";
+
+/* Class = "NSButtonCell"; title = "Add Captions Track"; ObjectID = "389"; */
+"389.title" = "添加字幕轨道";
+
+/* Class = "CocoaBindingsConnection"; ibShadowedDisplayPattern = "to %{value1}@"; ObjectID = "452"; */
+"452.ibShadowedDisplayPattern" = "到 %{value1}@";
+
+/* Class = "NSButtonCell"; title = "Save copy to disk"; ObjectID = "2Od-gf-WPC"; */
+"2Od-gf-WPC.title" = "将副本保存到磁盘";
+
+/* Class = "NSButtonCell"; title = "Location..."; ObjectID = "sVS-vL-Cuq"; */
+"sVS-vL-Cuq.title" = "位置...";
+
+/* Class = "NSTextFieldCell"; title = "Media File:"; ObjectID = "y4l-ml-IFN"; */
+"y4l-ml-IFN.title" = "媒体文件:";

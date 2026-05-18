@@ -1,0 +1,105 @@
+/* Class = "NSPopUpButton"; ibShadowedToolTip = "Choose the audio effect."; ObjectID = "0Mn-7s-UdH"; */
+"0Mn-7s-UdH.ibShadowedToolTip" = "选择音频效果。";
+
+/* Class = "NSButton"; ibShadowedToolTip = "If checked, the audio output of the selected clip(s) is muted.  Only accessible if the selected clip(s) have an audio track.  You can use an Audio Action to mute the volume for part of the clip."; ObjectID = "1V8-La-63k"; */
+"1V8-La-63k.ibShadowedToolTip" = "如果选中此复选框，则所选剪辑的音频输出将被静音。 只有在所选剪辑中有音轨时才能使用它。 您可以使用音频动作来静音剪辑音量的一部分。";
+
+/* Class = "NSSlider"; ibShadowedToolTip = "The amount of noise removal applied to the selected clip(s).  Only accessible if the selected clip(s) have an audio track and an effect enabled."; ObjectID = "4ia-mR-aya"; */
+"4ia-mR-aya.ibShadowedToolTip" = "应用于所选剪辑的降噪量。 仅当所选剪辑具有音轨并且启用了效果时，才能使用它。";
+
+/* Class = "NSTextFieldCell"; title = "Amount:"; ObjectID = "4iC-zc-RTm"; */
+"4iC-zc-RTm.title" = "比例:";
+
+/* Class = "NSButtonCell"; title = "Mute Audio"; ObjectID = "5kj-dZ-p0k"; */
+"5kj-dZ-p0k.title" = "静音";
+
+/* Class = "NSTextFieldCell"; title = "Mix Output:"; ObjectID = "6BK-E3-OxN"; */
+"6BK-E3-OxN.title" = "混合输出:";
+
+/* Class = "NSTextField"; ibShadowedToolTip = "The amount of noise removal applied to the selected clip(s).  Only accessible if the selected clip(s) have an audio track and an effect enabled."; ObjectID = "8oM-oE-82J"; */
+"8oM-oE-82J.ibShadowedToolTip" = "应用于所选剪辑的降噪量。 仅当所选剪辑具有音轨并且启用了效果时，才能使用它。";
+
+/* Class = "NSTextField"; ibShadowedToolTip = "The percentage by which other active clips with audio will have their volume reduced by."; ObjectID = "9hc-yO-H80"; */
+"9hc-yO-H80.ibShadowedToolTip" = "使用包括音频在内的其他活动剪辑降低音量的百分比。";
+
+/* Class = "NSTextFieldCell"; title = "Filter:"; ObjectID = "aPS-5R-5ry"; */
+"aPS-5R-5ry.title" = "过滤器:";
+
+/* Class = "NSTextFieldCell"; title = "Amount:"; ObjectID = "aPX-VY-fe1"; */
+"aPX-VY-fe1.title" = "比例:";
+
+/* Class = "NSTextFieldCell"; title = "50"; ObjectID = "aW3-mt-Tyf"; */
+"aW3-mt-Tyf.title" = "50";
+
+/* Class = "NSButton"; ibShadowedToolTip = "If checked, the audio output of the selected clip(s) will have an audio effect applied.  Only accessible if the selected clip(s) have an audio track."; ObjectID = "b53-ea-qvw"; */
+"b53-ea-qvw.ibShadowedToolTip" = "选中此复选框后，音频效果将应用于所选剪辑的音频输出。 只有在所选剪辑中有音轨时才能使用。";
+
+/* Class = "NSTextFieldCell"; title = "Volume:"; ObjectID = "Bsg-T1-kaU"; */
+"Bsg-T1-kaU.title" = "音量:";
+
+/* Class = "NSSlider"; ibShadowedToolTip = "The amount of the audio effect applied to the selected clip(s).  Only accessible if the selected clip(s) have an audio track and an effect enabled."; ObjectID = "cgE-LZ-EMf"; */
+"cgE-LZ-EMf.ibShadowedToolTip" = "应用于所选剪辑的音频效果量。 仅当所选剪辑具有音轨并且启用了效果时，才能使用它。";
+
+/* Class = "NSTextFieldCell"; title = "Audio Filters"; ObjectID = "cTY-dn-sEc"; */
+"cTY-dn-sEc.title" = "音频过滤器";
+
+/* Class = "CocoaBindingsConnection"; ibShadowedNoSelectionPlaceholder = " "; ObjectID = "dfa-uW-kju"; */
+"dfa-uW-kju.ibShadowedNoSelectionPlaceholder" = " ";
+
+/* Class = "NSTextField"; ibShadowedToolTip = "The Volume of the selected clip(s).  Only accessible if the selected clip(s) have an audio track.  You can use an Audio Action to reduce the volume for a period of time."; ObjectID = "dnu-vM-cCl"; */
+"dnu-vM-cCl.ibShadowedToolTip" = "所选剪辑的音量。 只有在所选剪辑中有音轨时才能使用它。 您可以使用音频操作在一段时间内降低音量。";
+
+/* Class = "NSTextFieldCell"; title = "Audio Mix"; ObjectID = "e14-vH-n70"; */
+"e14-vH-n70.title" = "音频混合";
+
+/* Class = "NSTextFieldCell"; title = "50"; ObjectID = "eC4-LK-cCF"; */
+"eC4-LK-cCF.title" = "50";
+
+/* Class = "NSTextFieldCell"; title = "Processing:"; ObjectID = "fdG-oE-tzZ"; */
+"fdG-oE-tzZ.title" = "正在处理中:";
+
+/* Class = "CocoaBindingsConnection"; ibShadowedNoSelectionPlaceholder = " "; ObjectID = "Gv3-tT-ded"; */
+"Gv3-tT-ded.ibShadowedNoSelectionPlaceholder" = " ";
+
+/* Class = "NSMenuItem"; title = "<DONTLOCALIZE>"; ObjectID = "I0B-7u-Ozk"; */
+"I0B-7u-Ozk.title" = "<DONTLOCALIZE>";
+
+/* Class = "NSButtonCell"; title = "Ducking:"; ObjectID = "Kga-TQ-7Za"; */
+"Kga-TQ-7Za.title" = "回避:";
+
+/* Class = "NSButton"; ibShadowedToolTip = "Toggles background noise removal on the clip."; ObjectID = "MJH-Mr-FKP"; */
+"MJH-Mr-FKP.ibShadowedToolTip" = "切换剪辑的背景噪音消除功能。";
+
+/* Class = "NSButton"; ibShadowedToolTip = "Ducking will cause the volume of other active audio clips in the timeline to reduce when sound is detected in the selected clip."; ObjectID = "Njj-Dk-bn9"; */
+"Njj-Dk-bn9.ibShadowedToolTip" = "对于回避，当在所选剪辑上检测到声音时，时间线中其他活动音频剪辑的音量会减小。";
+
+/* Class = "NSSlider"; ibShadowedToolTip = "The Volume of the selected clip(s).  Only accessible if the selected clip(s) have an audio track.  You can use an Audio Action to reduce the volume for a period of time."; ObjectID = "NxI-eW-ZAV"; */
+"NxI-eW-ZAV.ibShadowedToolTip" = "所选剪辑的音量。 只有在所选剪辑中有音轨时才能使用它。 您可以使用音频操作在一段时间内降低音量。";
+
+/* Class = "NSButtonCell"; title = "Smooth Volume Levels"; ObjectID = "O60-E9-m6j"; */
+"O60-E9-m6j.title" = "音量水平平滑";
+
+/* Class = "NSTextFieldCell"; title = "100"; ObjectID = "pAW-Ly-SQM"; */
+"pAW-Ly-SQM.title" = "100";
+
+/* Class = "NSTextFieldCell"; title = "100"; ObjectID = "pjU-XU-6jb"; */
+"pjU-XU-6jb.title" = "100";
+
+/* Class = "NSSlider"; ibShadowedToolTip = "The percentage by which other active clips with audio will have their volume reduced by."; ObjectID = "TuD-46-6Lx"; */
+"TuD-46-6Lx.ibShadowedToolTip" = "使用包括音频在内的其他活动剪辑降低音量的百分比。";
+
+/* Class = "NSButtonCell"; title = "Effect:"; ObjectID = "U6r-NB-1PS"; */
+"U6r-NB-1PS.title" = "效果:";
+
+/* Class = "NSTextField"; ibShadowedToolTip = "The amount of the audio effect applied to the selected clip(s).  Only accessible if the selected clip(s) have an audio track and an effect enabled."; ObjectID = "Vdm-eR-fKl"; */
+"Vdm-eR-fKl.ibShadowedToolTip" = "应用于所选剪辑的音频效果量。 仅当所选剪辑具有音轨并且启用了效果时，才能使用它。";
+
+/* Class = "NSButtonCell"; title = "Remove Background Noise"; ObjectID = "WpM-2d-Roj"; */
+"WpM-2d-Roj.title" = "消除背景噪音";
+
+/* Class = "NSButton"; ibShadowedToolTip = "Normalize and smooth out the volume in the clip, producing a clip with more uniform volume."; ObjectID = "x7Z-Qf-pvV"; */
+"x7Z-Qf-pvV.ibShadowedToolTip" = "通过生成具有更均匀音量的剪辑来标准化并平滑剪辑中的音量。";
+
+/* Class = "CocoaBindingsConnection"; ibShadowedNoSelectionPlaceholder = " "; ObjectID = "xFK-gX-Ucx"; */
+"xFK-gX-Ucx.ibShadowedNoSelectionPlaceholder" = " ";
+

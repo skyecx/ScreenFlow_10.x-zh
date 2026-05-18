@@ -1,0 +1,39 @@
+/* Class = "NSWindow"; title = "Preferences"; ObjectID = "1"; */
+"1.title" = "首选项";
+
+/* Class = "NSToolbarItem"; label = "Proxy"; ObjectID = "7WJ-l4-fcj"; */
+"7WJ-l4-fcj.label" = "代理";
+
+/* Class = "NSToolbarItem"; paletteLabel = "Proxy"; ObjectID = "7WJ-l4-fcj"; */
+"7WJ-l4-fcj.paletteLabel" = "代理";
+
+/* Class = "NSToolbarItem"; label = "General"; ObjectID = "11"; */
+"11.label" = "常规";
+
+/* Class = "NSToolbarItem"; paletteLabel = "General"; ObjectID = "11"; */
+"11.paletteLabel" = "常规";
+
+/* Class = "NSToolbarItem"; label = "Advanced"; ObjectID = "12"; */
+"12.label" = "高级设置";
+
+/* Class = "NSToolbarItem"; paletteLabel = "Advanced"; ObjectID = "12"; */
+"12.paletteLabel" = "高级设置";
+
+/* Class = "NSToolbarItem"; label = "Licenses"; ObjectID = "160"; */
+"160.label" = "授权";
+
+/* Class = "NSToolbarItem"; paletteLabel = "Licenses"; ObjectID = "160"; */
+"160.paletteLabel" = "授权";
+
+/* Class = "NSToolbarItem"; label = "Timeline"; ObjectID = "277"; */
+"277.label" = "时间线";
+
+/* Class = "NSToolbarItem"; paletteLabel = "Timeline"; ObjectID = "277"; */
+"277.paletteLabel" = "时间线";
+
+/* Class = "NSToolbarItem"; label = "Shortcuts"; ObjectID = "gu2-sZ-8oW"; */
+"gu2-sZ-8oW.label" = "快捷键";
+
+/* Class = "NSToolbarItem"; paletteLabel = "Shortcuts"; ObjectID = "gu2-sZ-8oW"; */
+"gu2-sZ-8oW.paletteLabel" = "快捷键";
+

@@ -1,0 +1,6 @@
+/* Class = "NSTextFieldCell"; title = "Recorded App Audio"; ObjectID = "GGl-h2-SfS"; */
+"GGl-h2-SfS.title" = "录制的应用音频";
+
+/* Class = "NSButton"; ibExternalAccessibilityDescription = "Toggle Recorded App Audio"; ObjectID = "tvd-T6-pSH"; */
+"tvd-T6-pSH.ibExternalAccessibilityDescription" = "切换录制的应用音频";
+

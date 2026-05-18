@@ -1,0 +1,18 @@
+/* Class = "CocoaBindingsConnection"; ibShadowedIsNilPlaceholder = "Optional"; ObjectID = "emw-e5-YC9"; */
+"emw-e5-YC9.ibShadowedIsNilPlaceholder" = "可选";
+
+/* Class = "NSButtonCell"; title = "Receive news emails from Telestream"; ObjectID = "GBQ-3o-GA9"; */
+"GBQ-3o-GA9.title" = "从 Telestream 接收新闻电子邮件";
+
+/* Class = "NSTextFieldCell"; title = "Last Name:"; ObjectID = "Ilr-rH-rCd"; */
+"Ilr-rH-rCd.title" = "姓：";
+
+/* Class = "NSTextFieldCell"; title = "Email:"; ObjectID = "NEa-gf-ijv"; */
+"NEa-gf-ijv.title" = "Email：";
+
+/* Class = "NSTextFieldCell"; title = "Visit Telestream's Privacy Policy"; ObjectID = "u02-mm-zs7"; */
+"u02-mm-zs7.title" = "访问 Telestream 的隐私政策";
+
+/* Class = "NSTextFieldCell"; title = "First Name:"; ObjectID = "zny-gi-7eQ"; */
+"zny-gi-7eQ.title" = "名：";
+

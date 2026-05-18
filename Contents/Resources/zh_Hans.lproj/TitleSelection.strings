@@ -1,0 +1,18 @@
+/* Class = "NSButtonCell"; title = "Cancel"; ObjectID = "2jB-fp-c9M"; */
+"2jB-fp-c9M.title" = "取消";
+
+/* Class = "NSButton"; ibExternalAccessibilityDescription = "Toggle Fullscreen Icons"; ObjectID = "57y-aN-bz3"; */
+"57y-aN-bz3.ibExternalAccessibilityDescription" = "切换全屏图标";
+
+/* Class = "NSButton"; ibShadowedToolTip = "Toggles displaying titles icons as fullscreen or shown in their final position when added to the timeline"; ObjectID = "57y-aN-bz3"; */
+"57y-aN-bz3.ibShadowedToolTip" = "切换将标题图标显示为全屏或在添加到时间线时显示在其最终位置";
+
+/* Class = "NSButtonCell"; title = "Fullscreen Icons"; ObjectID = "w7T-ao-8UI"; */
+"w7T-ao-8UI.title" = "フルスクリーンアイコン";
+
+/* Class = "NSButton"; ibShadowedToolTip = "Toggles displaying titles icons as fullscreen or shown in their final position when added to the timeline"; ObjectID = "wCb-3z-bTO"; */
+"wCb-3z-bTO.ibShadowedToolTip" = "切换将标题图标显示为全屏或在添加到时间线时显示在其最终位置";
+
+/* Class = "NSButtonCell"; title = "Select"; ObjectID = "XBJ-WB-MBw"; */
+"XBJ-WB-MBw.title" = "选择";
+

@@ -1,0 +1,51 @@
+/* Class = "NSTextFieldCell"; title = "6000"; ObjectID = "04g-Xt-bXw"; */
+"04g-Xt-bXw.title" = "6000";
+
+/* Class = "NSTextFieldCell"; title = "do not localize this..............."; ObjectID = "4SJ-Xb-U3n"; */
+"4SJ-Xb-U3n.title" = "do not localize this...............";
+
+/* Class = "NSTextFieldCell"; title = "100"; ObjectID = "5oh-yd-Kgp"; */
+"5oh-yd-Kgp.title" = "100";
+
+/* Class = "NSTextFieldCell"; title = "GBs"; ObjectID = "51s-Qx-eAi"; */
+"51s-Qx-eAi.title" = "GB/s";
+
+/* Class = "NSButtonCell"; title = "Automatic"; ObjectID = "52F-aX-IHJ"; */
+"52F-aX-IHJ.title" = "自动";
+
+/* Class = "NSTextFieldCell"; title = "Proxy Cache Location:"; ObjectID = "A0D-AI-tkN"; */
+"A0D-AI-tkN.title" = "代理缓存位置：";
+
+/* Class = "NSTextFieldCell"; title = "Options:"; ObjectID = "fDn-Kn-KVt"; */
+"fDn-Kn-KVt.title" = "选项：";
+
+/* Class = "NSButtonCell"; title = "Manual"; ObjectID = "iTD-4v-xwb"; */
+"iTD-4v-xwb.title" = "手动";
+
+/* Class = "NSButtonCell"; title = "Automatically delete proxy files after"; ObjectID = "jKM-wa-QCl"; */
+"jKM-wa-QCl.title" = "自动删除代理文件：";
+
+/* Class = "NSTextFieldCell"; title = "Proxies are lower quality movie files that take the place of the originals during editing.  When the final export is done, the originals will be used for the best quality.  In Automatic mode, ScreenFlow will decide if the imported content would benefit from having a proxy created."; ObjectID = "Oa4-zJ-rJJ"; */
+"Oa4-zJ-rJJ.title" = "代理是在编辑过程中替换原始电影文件的低质量文件。最终导出完成后，将使用原始文件并将恢复为最高质量。自动模式会自动确定加载的内容是否值得创建代理。";
+
+/* Class = "NSButtonCell"; title = "Create proxies at half original resolution"; ObjectID = "QHO-5K-5B5"; */
+"QHO-5K-5B5.title" = "创建一个原始分辨率一半的代理";
+
+/* Class = "NSButton"; ibShadowedToolTip = "Selects the capture disk to use for temporarily storing recordings. "; ObjectID = "rWo-u4-acm"; */
+"rWo-u4-acm.ibShadowedToolTip" = "选择捕获光盘以临时存储录制内容。 ";
+
+/* Class = "NSTextFieldCell"; title = "days"; ObjectID = "s5M-V0-b9F"; */
+"s5M-V0-b9F.title" = "天";
+
+/* Class = "NSButtonCell"; title = "Always"; ObjectID = "VQ0-fp-UHU"; */
+"VQ0-fp-UHU.title" = "总是";
+
+/* Class = "NSButtonCell"; title = "Limit size of proxy cache to"; ObjectID = "WYd-wi-X40"; */
+"WYd-wi-X40.title" = "代理缓存大小限制";
+
+/* Class = "NSButtonCell"; title = "Change..."; ObjectID = "yCg-U4-vwA"; */
+"yCg-U4-vwA.title" = "更改...";
+
+/* Class = "NSTextFieldCell"; title = "Proxy Creation Mode:"; ObjectID = "yNB-Yi-qae"; */
+"yNB-Yi-qae.title" = "代理创建模式：";
+

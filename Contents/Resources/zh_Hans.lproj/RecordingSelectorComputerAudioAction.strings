@@ -1,0 +1,6 @@
+/* Class = "NSButtonCell"; title = "Separate recorded apps into individual clips"; ObjectID = "pgk-Y5-wh8"; */
+"pgk-Y5-wh8.title" = "将录制的应用程序分成单独的剪辑";
+
+/* Class = "NSTextFieldCell"; title = "By default, ScreenFlow records all apps generating audio on your system.  Setting this option will split them into different clips after recording."; ObjectID = "vhm-jE-hWU"; */
+"vhm-jE-hWU.title" = "除非您更改设置，否则 ScreenFlow 会记录在您的系统上生成音频的所有应用程序。设置此选项后，每个录制的应用程序在录制后都会有不同的剪辑。。";
+

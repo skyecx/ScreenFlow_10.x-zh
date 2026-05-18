@@ -1,0 +1,15 @@
+/* Class = "NSMenuItem"; title = "Item 1"; ObjectID = "0nf-tJ-GJ8"; */
+"0nf-tJ-GJ8.title" = "Item 1";
+
+/* Class = "NSTextFieldCell"; title = "Style:"; ObjectID = "7mM-DN-olv"; */
+"7mM-DN-olv.title" = "风格：";
+
+/* Class = "NSMenuItem"; title = "Import..."; ObjectID = "AMh-2K-8v7"; */
+"AMh-2K-8v7.title" = "导入...";
+
+/* Class = "NSMenuItem"; title = "Manage..."; ObjectID = "bcI-1l-rep"; */
+"bcI-1l-rep.title" = "管理...";
+
+/* Class = "NSTextFieldCell"; title = "Intensity:"; ObjectID = "ddz-ea-bxf"; */
+"ddz-ea-bxf.title" = "强度";
+
